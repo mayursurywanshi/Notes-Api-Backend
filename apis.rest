@@ -1,0 +1,60 @@
+GET http://localhost:3000
+
+
+###
+POST http://localhost:3000/api/register
+Content-Type: application/json
+
+{
+    "name": "Mayur",
+    "email": "Mayur@Example.com",
+    "password": "Pass@123"
+}
+
+
+###
+POST http://localhost:3000/api/login
+Content-Type: application/json
+
+{
+    "email": "sujoy@codersgyan.com",
+    "password": "Pass@123"
+}
+
+
+### Create note
+POST http://localhost:3000/api/notes
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjcsImVtYWlsIjoic3Vqb3lAY29kZXJzZ3lhbi5jb20iLCJpYXQiOjE3Njg1Mzg0NTQsImV4cCI6MTc2ODUzOTA1NH0.JRNxvpUvfSNXj4QmV9cYQf9Np2siOfjeIz3BxL78BVE
+
+
+{
+    "title": "Welcome to the ",
+    "body": "This is note 7"
+}
+
+### Get all notes
+GET http://localhost:3000/api/notes
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjcsImVtYWlsIjoic3Vqb3lAY29kZXJzZ3lhbi5jb20iLCJpYXQiOjE3Njg1Mzg0NTQsImV4cCI6MTc2ODUzOTA1NH0.JRNxvpUvfSNXj4QmV9cYQf9Np2siOfjeIz3BxL78BVE
+
+
+### Get a single note
+GET http://localhost:3000/api/notes/7
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjcsImVtYWlsIjoic3Vqb3lAY29kZXJzZ3lhbi5jb20iLCJpYXQiOjE3Njg1Mzg0NTQsImV4cCI6MTc2ODUzOTA1NH0.JRNxvpUvfSNXj4QmV9cYQf9Np2siOfjeIz3BxL78BVE
+
+
+### Update note
+PATCH http://localhost:3000/api/notes/7
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjcsImVtYWlsIjoic3Vqb3lAY29kZXJzZ3lhbi5jb20iLCJpYXQiOjE3Njg1Mzg0NTQsImV4cCI6MTc2ODUzOTA1NH0.JRNxvpUvfSNXj4QmV9cYQf9Np2siOfjeIz3BxL78BVE
+
+{
+    "body": "This is note 7 updated"
+}
+
+### Delete note
+DELETE http://localhost:3000/api/notes/7
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjcsImVtYWlsIjoic3Vqb3lAY29kZXJzZ3lhbi5jb20iLCJpYXQiOjE3Njg1Mzg0NTQsImV4cCI6MTc2ODUzOTA1NH0.JRNxvpUvfSNXj4QmV9cYQf9Np2siOfjeIz3BxL78BVE
